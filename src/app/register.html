@@ -1,0 +1,159 @@
+<div class="register-container">
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <h1>🏠 Room Buddy</h1>
+    </div>
+    <nav class="nav-menu">
+      <a routerLink="/home" class="nav-link">Home</a>
+      <a routerLink="/about" class="nav-link">About</a>
+      <a routerLink="/properties" class="nav-link">Properties</a>
+      <a routerLink="/services" class="nav-link">Services</a>
+      <a routerLink="/contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a routerLink="/login" class="btn btn-outline">Login</a>
+      <a routerLink="/register" class="btn btn-primary active">Register</a>
+    </div>
+  </header>
+
+  <!-- Register Section -->
+  <section class="register-section">
+    <div class="register-wrapper">
+      <div class="register-card">
+        <div class="register-header">
+          <h1>Create Account</h1>
+          <p>Join Room Buddy and find your perfect home</p>
+        </div>
+        
+        <form class="register-form" (ngSubmit)="onSubmit()">
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input 
+              type="text" 
+              id="fullName" 
+              name="fullName"
+              [(ngModel)]="registerForm.fullName"
+              placeholder="Enter your full name" 
+              required
+            >
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input 
+                type="email" 
+                id="email" 
+                name="email"
+                [(ngModel)]="registerForm.email"
+                placeholder="Enter your email" 
+                required
+              >
+            </div>
+            
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input 
+                type="tel" 
+                id="phone" 
+                name="phone"
+                [(ngModel)]="registerForm.phone"
+                placeholder="Enter phone number" 
+                required
+              >
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="userType">I am a</label>
+            <select 
+              id="userType" 
+              name="userType"
+              [(ngModel)]="registerForm.userType"
+              required
+            >
+              <option value="customer">Tenant (Looking for property)</option>
+              <option value="seller">Property Owner (Have property to rent)</option>
+            </select>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input 
+                type="password" 
+                id="password" 
+                name="password"
+                [(ngModel)]="registerForm.password"
+                placeholder="Create password" 
+                required
+              >
+            </div>
+            
+            <div class="form-group">
+              <label for="confirmPassword">Confirm Password</label>
+              <input 
+                type="password" 
+                id="confirmPassword" 
+                name="confirmPassword"
+                [(ngModel)]="registerForm.confirmPassword"
+                placeholder="Confirm password" 
+                required
+              >
+            </div>
+          </div>
+          
+          <label class="checkbox-label">
+            <input type="checkbox" required>
+            <span>I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></span>
+          </label>
+          
+          <button type="submit" class="btn btn-primary btn-large">Create Account</button>
+        </form>
+        
+        <div class="register-footer">
+          <p>Already have an account? <a routerLink="/login">Login here</a></p>
+        </div>
+        
+        <div class="divider">
+          <span>OR</span>
+        </div>
+        
+        <div class="social-login">
+          <button class="btn-social btn-google">
+            <span>🔍</span> Sign up with Google
+          </button>
+          <button class="btn-social btn-facebook">
+            <span>📘</span> Sign up with Facebook
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Room Buddy</h3>
+        <p>Your trusted rental accommodation platform</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a routerLink="/about">About Us</a>
+        <a routerLink="/properties">Properties</a>
+        <a routerLink="/services">Services</a>
+        <a routerLink="/contact">Contact</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <p>Email: info&#64;roombuddy.com</p>
+        <p>Phone: +91 XXXXXXXXXX</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Room Buddy. All rights reserved.</p>
+    </div>
+  </footer>
+</div>

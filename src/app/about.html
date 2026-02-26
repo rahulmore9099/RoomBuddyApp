@@ -1,0 +1,92 @@
+<div class="about-container">
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <h1>🏠 Room Buddy</h1>
+    </div>
+    <nav class="nav-menu">
+      <a routerLink="/home" class="nav-link">Home</a>
+      <a routerLink="/about" class="nav-link active">About</a>
+      <a routerLink="/properties" class="nav-link">Properties</a>
+      <a routerLink="/services" class="nav-link">Services</a>
+      <a routerLink="/contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a routerLink="/login" class="btn btn-outline">Login</a>
+      <a routerLink="/register" class="btn btn-primary">Register</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title">{{ title }}</h1>
+      <p class="hero-description">
+        Room Buddy is revolutionizing the rental accommodation market by providing a direct, 
+        transparent, and hassle-free platform for property owners and tenants. No brokers, 
+        no hidden charges, just genuine connections.
+      </p>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="stats-grid">
+      @for (stat of stats; track stat.label) {
+        <div class="stat-card">
+          <h2 class="stat-value">{{ stat.value }}</h2>
+          <p class="stat-label">{{ stat.label }}</p>
+        </div>
+      }
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section">
+    <h2 class="section-title">What We Stand For</h2>
+    <div class="features-grid">
+      @for (feature of features; track feature.title) {
+        <div class="feature-card">
+          <div class="feature-icon">{{ feature.icon }}</div>
+          <h3 class="feature-title">{{ feature.title }}</h3>
+          <p class="feature-description">{{ feature.description }}</p>
+        </div>
+      }
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <h2 class="cta-title">Ready to Find Your Perfect Home?</h2>
+    <p class="cta-description">Join thousands of satisfied users who found their ideal accommodation through Room Buddy</p>
+    <div class="cta-actions">
+      <a routerLink="/properties" class="btn btn-large btn-primary">Browse Properties</a>
+      <a routerLink="/register" class="btn btn-large btn-outline">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Room Buddy</h3>
+        <p>Your trusted rental accommodation platform</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a routerLink="/about">About Us</a>
+        <a routerLink="/properties">Properties</a>
+        <a routerLink="/services">Services</a>
+        <a routerLink="/contact">Contact</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <p>Email: info&#64;roombuddy.com</p>
+        <p>Phone: +91 XXXXXXXXXX</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Room Buddy. All rights reserved.</p>
+    </div>
+  </footer>
+</div>
